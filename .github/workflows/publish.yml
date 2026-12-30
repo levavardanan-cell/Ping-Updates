@@ -2,7 +2,7 @@ name: Publish Ping
 on:
   push:
     branches: [main]
-    paths: ['Ping-Platinum.apk', 'version.txt']
+    paths: ['Ping-Platinum.apk', 'version.txt', '.github/workflows/publish.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -10,7 +10,7 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
       - name: Verify the Android signing certificate and publish
@@ -23,9 +23,12 @@ jobs:
           version=$(cat version.txt)
           [[ "$version" =~ ^[0-9]+\.[0-9]+(\.[0-9]+)?$ ]]
           tools=$(find "$ANDROID_HOME/build-tools" -type f -name apksigner | sort -V | tail -1)
-          cert=$("$tools" verify --print-certs "$file" | awk '/^Signer #1 certificate SHA-256 digest:/ {print $NF}')
+          "$tools" verify --verbose --print-certs-pem "$file" | tee /tmp/ping-certs.pem
+          cert=$(openssl x509 -in /tmp/ping-certs.pem -outform DER | sha256sum | cut -d' ' -f1)
+          echo "Certificate: $cert"
           test "$cert" = '71e3127c9f52959763a7b6c9c8916c2b51ccca43dbc72e60b6f94f497eac4762'
-          info=$("$(dirname "$tools")/aapt" dump badging "$file")
+          info=$("$(dirname "$tools")/aapt2" dump badging "$file")
+          echo "$info" | sed -n '1p'
           grep -F "package: name='dev.bloodnative.plasma.ping.platinum'" <<< "$info"
           grep -F "versionName='$version'" <<< "$info"
           gh release create "v$version" "$file" --target "$GITHUB_SHA" --title "Пинг Платина $version" --notes "Обновление для Android ARM64. Устанавливай поверх предыдущей версии."
