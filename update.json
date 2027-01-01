@@ -1,1 +1,1 @@
-{"version": "5.5", "size": 960105, "sha256": "1a4d8a639effcb0512286a0cd18c19c876af57c710424d6fc285903d5c176354", "notes": "English / Русский — выбор языка в настройках. Нижняя панель стала ниже и компактнее. / Language selection and smaller floating dock."}
+{"version": "5.6", "size": 960107, "sha256": "9318c9f830d7b71a1a1cff5b45e2c726ffc6373a8dbeb8bb9b451abbde442a2b", "notes": "Нижняя панель стала тоньше (60 dp), эффект стекла сохранён. / Slimmer floating dock."}
