@@ -1,1 +1,1 @@
-{"version": "9.14", "size": 1009581, "sha256": "7542cf55ef3a28ca97cab6cff6bd62f4ecb8e9ea9ce5628304f453f582bcb64e", "notes": "Групповой импорт Telegram-ников из одной формы и проверка пар / Batch Telegram username import and pair review"}
+{"version": "9.15", "size": 1013677, "sha256": "a741edd99c16b16cee6a63e4ae04dab9c4c4dfed9bd3c643ff690b1847a4377c", "notes": "Обновление статуса прямо из профиля друга, защита имени и избранного / Refresh Steam status in a friend profile, protected name and favorite edits"}
