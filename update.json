@@ -1,1 +1,1 @@
-{"version": "5.7", "size": 964204, "sha256": "d8e045957d0feb2e2e1c77576f4ce7914974970fce8c3523c8f6ae66939397a4", "notes": "Активные иконки нижней панели плавно заполняются цветом темы. / Animated filled tab icons."}
+{"version": "6.0", "size": 964202, "sha256": "09c20a34b67862c728bb9329d9e052b043a3932f879e816b8c0c20d310127a6a", "notes": "Визуальная переработка: друзья, обложки игр, профиль, настройки, первый запуск и преломление краёв подвижной таблетки. / Visual refresh and live refraction around the selection lens."}
