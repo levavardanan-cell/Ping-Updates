@@ -1,1 +1,1 @@
-{"version": "5.6", "size": 960107, "sha256": "9318c9f830d7b71a1a1cff5b45e2c726ffc6373a8dbeb8bb9b451abbde442a2b", "notes": "Нижняя панель стала тоньше (60 dp), эффект стекла сохранён. / Slimmer floating dock."}
+{"version": "5.7", "size": 964204, "sha256": "d8e045957d0feb2e2e1c77576f4ce7914974970fce8c3523c8f6ae66939397a4", "notes": "Активные иконки нижней панели плавно заполняются цветом темы. / Animated filled tab icons."}
