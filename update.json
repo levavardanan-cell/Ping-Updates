@@ -1,1 +1,1 @@
-{"version": "9.31", "size": 1038253, "sha256": "c80355e3c8aa1d14296fd764a577d98a27c0ddfbf562789042b48c5dc2fb2501", "notes": "Подключённый бот: просмотр новых сообщений выбранного друга без API ID. Только при открытом просмотре, без истории и отправки / Connected bot: live preview, no history or sending."}
+{"version": "9.32", "size": 1046445, "sha256": "63db4d728e06132cc809c6bef04cc750b9115c6b22253303dc3e831d857bd18f", "notes": "Единый мастер Steam × Telegram: проверка подключения, разрешений и связок / Unified Steam and Telegram connection diagnostics"}
