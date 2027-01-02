@@ -1,1 +1,1 @@
-{"version": "9.29", "size": 1025965, "sha256": "bce94eb48eba69fd63e437e2b79dc73d64e3a3e551565367da84dacb7ecb6240", "notes": "Единый стиль диалогов, компактный выбор друзей с аватарами, поиском и закреплёнными кнопками / Consistent dialogs and compact searchable friend picker with avatars"}
+{"version": "9.30", "size": 1030061, "sha256": "f0310fd00db98f7f6c464f478425ff8f32b28109d9038d28eaee9361890da802", "notes": "Выбор контактов Telegram по умолчанию, без ввода @ника / Telegram contact picker first, no username typing"}
