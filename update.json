@@ -1,1 +1,1 @@
-{"version": "9.21", "size": 1017773, "sha256": "27d771e7523fa9e0b65faac5bb9921389f8dd5f17ef07ee5553942ee85f68c70", "notes": "Проверка актуальной привязки Telegram перед переходом, черновиком и загрузкой фото / Verify current Telegram link before chat, draft and photo loading"}
+{"version": "9.22", "size": 1017773, "sha256": "1f8a25da6cec704ed5810109e3d200ee1d86d33d5d2630d0b3cd0f9c1b4716d3", "notes": "Актуальные компании выше, сохранённые игры отдельно, свежие игроки первыми / Current companies first, saved games separate, fresh players first"}
