@@ -1,1 +1,1 @@
-{"version": "9.20", "size": 1017773, "sha256": "f53972146b9f70cefbd1b3b52cce356008dc37f09b3ac68ef427bc31abdf1f5a", "notes": "Точнее статусы Steam при противоречивых и некорректных ответах / Strict Steam presence and duplicate conflict handling"}
+{"version": "9.21", "size": 1017773, "sha256": "27d771e7523fa9e0b65faac5bb9921389f8dd5f17ef07ee5553942ee85f68c70", "notes": "Проверка актуальной привязки Telegram перед переходом, черновиком и загрузкой фото / Verify current Telegram link before chat, draft and photo loading"}
