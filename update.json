@@ -1,1 +1,1 @@
-{"version": "9.25", "size": 1021869, "sha256": "9f8db08a45fa1fc45ab9d6d59b01d57762de0c8ab9fe8eec071155a98f6fb55b", "notes": "Безопасное управление компаниями и более быстрый выбор участников / Safe group management and faster member selection"}
+{"version": "9.26", "size": 1021869, "sha256": "41d17ec7d14ff31b8c9e28b329fd2c98b6d2bf70febe138545c8b24a92b350fa", "notes": "Точные обложки по AppID, меньше ошибок загрузки после офлайна / Exact AppID artwork, better recovery after offline"}
