@@ -1,1 +1,1 @@
-{"version": "9.16", "size": 1013677, "sha256": "6a7d05acc6ba5b26abfeec8d373b88928bac5aaefc35c04f414a443179b3891d", "notes": "Восстановление загрузки аватарок после ошибок сети и очереди; корректные инициалы / Avatar retry after network or queue errors, correct initial placeholders"}
+{"version": "9.17", "size": 1013677, "sha256": "7bd40633c5570f1f5bf0f948e74e55892b890e0e5bf988a64401b90c908fd672", "notes": "Точные игровые компании по AppID даже без названия; отдельно свежие игроки и снимки / Exact AppID group even without title; current and saved players shown separately"}
