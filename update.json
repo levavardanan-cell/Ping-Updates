@@ -1,1 +1,1 @@
-{"version": "9.19", "size": 1017773, "sha256": "015b789016cbb8ae5081cb05ee022ba7e58e29a2d053265fd234d4e8e9815404", "notes": "Надёжные быстрые действия и изменение состава компании без перезаписи новых данных / Reliable quick actions and group edits without overwriting newer changes"}
+{"version": "9.20", "size": 1017773, "sha256": "f53972146b9f70cefbd1b3b52cce356008dc37f09b3ac68ef427bc31abdf1f5a", "notes": "Точнее статусы Steam при противоречивых и некорректных ответах / Strict Steam presence and duplicate conflict handling"}
