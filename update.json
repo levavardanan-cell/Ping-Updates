@@ -1,1 +1,1 @@
-{"version": "9.15", "size": 1013677, "sha256": "a741edd99c16b16cee6a63e4ae04dab9c4c4dfed9bd3c643ff690b1847a4377c", "notes": "Обновление статуса прямо из профиля друга, защита имени и избранного / Refresh Steam status in a friend profile, protected name and favorite edits"}
+{"version": "9.16", "size": 1013677, "sha256": "6a7d05acc6ba5b26abfeec8d373b88928bac5aaefc35c04f414a443179b3891d", "notes": "Восстановление загрузки аватарок после ошибок сети и очереди; корректные инициалы / Avatar retry after network or queue errors, correct initial placeholders"}
