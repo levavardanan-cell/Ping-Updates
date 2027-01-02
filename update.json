@@ -1,1 +1,1 @@
-{"version": "9.26", "size": 1021869, "sha256": "41d17ec7d14ff31b8c9e28b329fd2c98b6d2bf70febe138545c8b24a92b350fa", "notes": "Точные обложки по AppID, меньше ошибок загрузки после офлайна / Exact AppID artwork, better recovery after offline"}
+{"version": "9.27", "size": 1021869, "sha256": "ed31eac9d377c204e9cfe7b84f2659bc71b85797103c70e08bd3a0a1a41d7778", "notes": "Защита восстановления: проверка всех заменяемых данных перед подтверждением / Restore protection: recheck all affected data before replacement"}
